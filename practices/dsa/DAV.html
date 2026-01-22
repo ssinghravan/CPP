@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAV School Fee Management</title>
+    <link rel="stylesheet" href="">
+</head>
+<body>styles.css
+    <header>
+        <h1>DAV School Fee Management System</h1>
+        <nav>
+            <a href="#admin">Admin Login</a>
+            <a href="#parent">Parent Login</a>
+        </nav>
+    </header>
+    <main>
+        <section class="welcome">
+            <h2>Welcome to DAV School</h2>
+            <p>Manage and pay your school fees with ease.</p>
+        </section>
+        <section id="admin" class="login">
+            <h2>Admin Login</h2>
+            <form id="adminForm">
+                <label for="adminUsername">Username:</label>
+                <input type="text" id="adminUsername" required>
+                <label for="adminPassword">Password:</label>
+                <input type="password" id="adminPassword" required>
+                <button type="button" onclick="adminLogin()">Login</button>
+            </form>
+        </section>
+        <section id="parent" class="login">
+            <h2>Parent Login</h2>
+            <form id="parentForm">
+                <label for="studentId">Student ID:</label>
+                <input type="text" id="studentId" required>
+                <button type="button" onclick="parentLogin()">Login</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 DAV School. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
