@@ -22,5 +22,7 @@ int main(){
     *pp= &x;
     x=x+ **pp +*p;
     cout<< x<< " "<< y<<endl;
+    cout<< &x<< " "<< &y<<endl;
     return 0;
+
 }
